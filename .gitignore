@@ -3,3 +3,6 @@ data/
 web/node_modules/
 web/dist/
 models/tessdata/*.traineddata
+__pycache__/
+.pytest_cache/
+models/tessdata/configs
